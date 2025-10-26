@@ -1,0 +1,12 @@
+=== Weather Guess Game ===
+
+Can you guess today's weather?
+Options: Sunny, Rainy, or Cloudy
+
+Enter your guess: rainy
+
+Actual Weather: Sunny
+
+Oops! Wrong Guess. Better Luck Next Time!
+
+Thanks for playing!

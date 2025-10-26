@@ -1,0 +1,27 @@
+
+---
+
+### **project.yml**
+```yaml
+project:
+  name: Weather Guess
+  day: 27
+  week: 4
+  author: Faiz Ur Rehman Ashrafi
+  language: Python
+  category: Mini Games / OOP Practice
+  version: 3.0
+  description: >
+    A simple console-based weather guessing game using Python.
+    The user guesses if today's weather is Sunny, Rainy, or Cloudy.
+    Includes functional, OOP, and validated versions for learning progression.
+  files:
+    - 01_weather_guess_basic.py
+    - 02_weather_guess_improved.py
+    - 03_weather_guess_perfect.py
+  concepts:
+    - random.choice()
+    - input handling
+    - conditional logic
+    - class and methods
+    - input validation
